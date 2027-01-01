@@ -12,3 +12,12 @@
 @media(max-width:900px){.hero-grid{gap:5%;grid-template-columns:1fr .9fr}.hero-photo{height:410px}.intro-grid{grid-template-columns:.3fr 1fr  .8fr;gap:4%}.section-pad{padding:85px 0}.main-nav{gap:18px}.contact-grid{gap:8%}}
 @media(max-width:680px){.container{width:min(100% - 36px,520px)}.nav-wrap{height:70px}.menu-toggle{display:block;order:3}.nav-cta{display:none}.main-nav{display:none;position:absolute;top:70px;right:0;left:0;background:var(--paper);padding:18px 25px 24px;flex-direction:column;gap:13px;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #0000000b}.main-nav.open{display:flex}.main-nav a{padding:5px 0}.hero{padding:45px 0 65px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:30px}.hero-content{padding:0}.hero h1{font-size:47px}.hero-lead{font-size:12px}.hero-note{margin-top:34px}.hero-visual{width:88%;margin-right:auto;padding:0 0 25px 0}.hero-photo{height:340px}.hero-stamp{left:-25px;width:88px;height:88px}.hero-caption{right:-22px}.scroll-cue{display:none}.section-pad{padding:72px 0}.intro-grid{grid-template-columns:1fr;gap:24px}.section-index{padding:0}.intro-copy{max-width:540px}.intro-image{height:330px;width:82%;margin-right:auto}.section-heading{display:block;margin-bottom:30px}.section-heading>p{margin-top:15px}.service-item{grid-template-columns:42px 1fr 22px;padding:20px 0}.service-item h3{font-size:15px}.service-item p{font-size:9px}.gallery-grid{grid-template-columns:1fr 1fr;gap:10px}.gallery-card,.gallery-large{height:240px;margin:0!important}.gallery-card:first-child{grid-column:1/-1;height:300px}.contact-grid{grid-template-columns:1fr;gap:45px}.contact h2{font-size:39px}.footer-inner{flex-wrap:wrap}.footer-inner>p{order:3;width:100%;text-align:center}.copyright{font-size:8px}.floating-whatsapp{width:44px;height:44px;bottom:15px;left:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Generated editorial imagery; replace with Saba's real photos when available. */
+.photo-placeholder.has-image{background:#e8e0d4}
+.photo-placeholder.has-image:before,.photo-placeholder.has-image:after{display:none}
+.generated-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero-photo .generated-photo{object-position:center}
+.gallery-card .generated-photo{transition:transform .6s ease}
+.gallery-card:hover .generated-photo{transform:scale(1.035)}
+.gallery-card .gallery-label{z-index:2;background:rgba(247,244,238,.88);padding:4px 8px}
